@@ -9,3 +9,8 @@ A user on the platform must be first authenticated to access the platform. Pleas
 
 ![Login](https://s3.amazonaws.com/www.dreamhomereport.com/login.PNG)
 
+## Landing Page
+Upon successful log in, a user should see the following landing page. 
+
+
+
