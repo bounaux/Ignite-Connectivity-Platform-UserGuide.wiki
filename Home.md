@@ -49,6 +49,11 @@ The following screen shows a given line's recent SMS usage history. Notice here 
 
 ![SMS Usage](https://s3.amazonaws.com/www.dreamhomereport.com/smsusage.PNG)
 
+### Provision Services
+As described above, this page is where a user can change configurations for a given line. As the screen below shows, this line has Block-Tether checked, meaning this line is not allowed to be used in a mobile hotspot; it has United States Roamig enabled, meaning this line is allowed to roam domestically. It has a on-net data bucket Data Pass of 4.883 GB. This is an active line, and it is associated with an entity called IgniteIT. The active retail plan for this line is set to Generic IOT Plan. 
+
+![Provision Services](https://s3.amazonaws.com/www.dreamhomereport.com/provision.PNG)
+
 ## Dashboard 
 The Dashboard page displays a collection of plots and tables to highlight the Customer Account's performance. Each Customer Account may have different configuraitons as what plots and tables are included. Please consult with your Ignite point of contact for details. The following screen shows some examples of plots and tables could be included. 
 
