@@ -25,6 +25,9 @@ A user can use the Search page to search for a subscriber by phone number, or a 
 Once a valid subscriber line is found by SIM number or phone number, a summary page is displayed for this line. If this line has recent usage, then a snapshot of usage is also displayed. And if there is any location info is available, a map of the device's approximate location is displayed as well. 
  
 ![Line Summary Top](https://s3.amazonaws.com/www.dreamhomereport.com/sub1.PNG)
+
+If a user wishes to change any configuration on a give line, she may use the Provision Services button to navigate to the Provision Services page to make changes.  
+
 ![Line Summary Bottom](https://s3.amazonaws.com/www.dreamhomereport.com/sub2.PNG)
 
 Under the Line Details box title line, 3 links are available to query the line's recent voice, sms, and data usage history. Notice all usage history are categorized by the service type such as on-net, domestic roaming, and international roaming, as the different types may have different charging rates associated with. 
