@@ -12,8 +12,16 @@ A user on the platform must be first authenticated to access the platform. Pleas
 ## Landing Page
 Upon successful log in, a user should see the following landing page. 
 
-![Landing page](https://s3.amazonaws.com/www.dreamhomereport.com/landingpage.PNG)
+![Landing page](https://s3.amazonaws.com/www.dreamhomereport.com/lan
+dingpage.PNG)
 
 Two cards are displayed here. The primary Account Summary card displays a snapshot of the Customer Account this user belongs to. In this example, the Customer Account is for a comapny called IgniteIT. 
+
+## Search Page
+A user can use the Search page to search for a subscriber by phone number, or a SIM card by SIM number, or device by IMEI. A SIM card can be brand new - in this case the platform will offer to activate it; or the card can be currently in use, or suspended, or deactivated, etc. 
+
+![Search](https://s3.amazonaws.com/www.dreamhomereport.com/search.PNG)
+![New SIM](https://s3.amazonaws.com/www.dreamhomereport.com/newsim.PNG)
+ 
 
 
