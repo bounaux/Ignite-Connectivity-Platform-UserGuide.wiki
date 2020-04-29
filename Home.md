@@ -1,2 +1,11 @@
 # Ignite Connectivity Platform User Guide
+Last Updated On 4/29/2020
+
+## Introduction
+[Ignite Connectivity Platform](http://goigniteit.com/) is developed to offer IOT solution providers and distributors a solution to manage their cellular service offerings. A customer on the Ignite Connectivity Platform can purchase cellular connectivity and offer that to its subscribers, manage all subscribers life cycles, organize the subscriber base at multiple levels, monitor and manage cost of the services. This document serves as the user guide of the platform's user interface. 
+
+## Login
+A user on the platform must be first authenticated to access the platform. Please consult with your Ignite point of contact for your login credentials. 
+![](https://s3.amazonaws.com/www.dreamhomereport.com/login.PNG)
+
 
