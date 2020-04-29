@@ -68,5 +68,8 @@ This is a customizable page where a Customer Account may choose to use Ignite CO
 ## SIMs
 This is a customizable page where a Customer Account may choose to use Ignite COnnectivity Platform to manage its SIM card inventory. 
 
+## APIs
+This is link to the developer portal URL. API documentation is also hosted on Github, URL: [https://github.com/bounaux/Ignite-Connectivity-APIs/wiki](https://github.com/bounaux/Ignite-Connectivity-APIs/wiki) 
+
 
 
