@@ -12,5 +12,8 @@ A user on the platform must be first authenticated to access the platform. Pleas
 ## Landing Page
 Upon successful log in, a user should see the following landing page. 
 
+![Landing page](https://s3.amazonaws.com/www.dreamhomereport.com/landingpage.PNG)
+
+Two cards are displayed here. The primary Account Summary card displays a snapshot of the Customer Account this user belongs to. In this example, the Customer Account is for a comapny called IgniteIT. 
 
 
