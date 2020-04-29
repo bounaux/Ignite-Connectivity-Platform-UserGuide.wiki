@@ -23,5 +23,9 @@ A user can use the Search page to search for a subscriber by phone number, or a 
 ![Search](https://s3.amazonaws.com/www.dreamhomereport.com/search.PNG)
 ![New SIM](https://s3.amazonaws.com/www.dreamhomereport.com/newsim.PNG)
  
-
+## Line Details Page
+Once a valid subscriber line is found by SIM number or phone number, a summary page is displayed for this line. If this line has recent usage, then a snapshot of usage is also displayed. And if there is any location info is available, a map of the device's approximate location is displayed as well. 
+ 
+![Line Summary Top](https://s3.amazonaws.com/www.dreamhomereport.com/sub1.PNG)
+![Line Summary Bottom](https://s3.amazonaws.com/www.dreamhomereport.com/sub2.PNG)
 
