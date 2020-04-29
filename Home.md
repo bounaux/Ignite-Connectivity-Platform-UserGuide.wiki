@@ -45,3 +45,8 @@ The following screen shows a given line's recent voice usage history. Notice her
 The following screen shows a given line's recent SMS usage history. Notice here a SMS message is captured with the time stamp, and the other messaging party's number, the direction of the SMS (incoming or out going). 
 
 ![SMS Usage](https://s3.amazonaws.com/www.dreamhomereport.com/smsusage.PNG)
+
+## Dashboard 
+The Dashboard page displays a collection of plots and tables to highlight the Customer Account's performance. Each Customer Account may have different configuraitons as what plots and tables are included. Please consult with your Ignite point of contact for details. The following screen shows some examples of plots and tables could be included. 
+
+![Dashboard](https://s3.amazonaws.com/www.dreamhomereport.com/dashboard.PNG)
