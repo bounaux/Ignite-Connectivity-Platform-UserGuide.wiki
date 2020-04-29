@@ -6,5 +6,6 @@ Last Updated On 4/29/2020
 
 ## Login
 A user on the platform must be first authenticated to access the platform. Please consult with your Ignite point of contact for your login credentials. 
+
 ![Login](https://s3.amazonaws.com/www.dreamhomereport.com/login.PNG)
 
