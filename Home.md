@@ -58,3 +58,7 @@ As described above, this page is where a user can change configurations for a gi
 The Dashboard page displays a collection of plots and tables to highlight the Customer Account's performance. Each Customer Account may have different configuraitons as what plots and tables are included. Please consult with your Ignite point of contact for details. The following screen shows some examples of plots and tables could be included. 
 
 ![Dashboard](https://s3.amazonaws.com/www.dreamhomereport.com/dashboard.PNG)
+
+## Management
+This is where administration tasks are available. For example, a user may wish to upload a CSV file to have multiple SIM cards activated; or she may wish to review the Customer Account's charging rates, etc. 
+
