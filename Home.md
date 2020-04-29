@@ -27,3 +27,21 @@ Once a valid subscriber line is found by SIM number or phone number, a summary p
 ![Line Summary Top](https://s3.amazonaws.com/www.dreamhomereport.com/sub1.PNG)
 ![Line Summary Bottom](https://s3.amazonaws.com/www.dreamhomereport.com/sub2.PNG)
 
+Under the Line Details box title line, 3 links are available to query the line's recent voice, sms, and data usage history. Notice all usage history are categorized by the service type such as on-net, domestic roaming, and international roaming, as the different types may have different charging rates associated with. 
+
+All usage history are recorded for billing purpose only. There is absolutely no subscriber private data ever being recorded or stored. 
+
+### Data Usage History
+The following screen shows a given line's recent data usage history. Notice here a data session is captured with the timestamp, device IMEI (sometimes this value is not reliable), the target IP address the device tried to communicate with, and traffic volume counted in Byte. 
+
+![Data Usage](https://s3.amazonaws.com/www.dreamhomereport.com/datausage.PNG)
+
+### Voice Usage History
+The following screen shows a given line's recent voice usage history. Notice here a voice call is captured with the timestamp, the other calling party's number, the direction of the call (incoming or outgoing), and the number of minutes called (rounded up).
+
+![Voice Call Usage](https://s3.amazonaws.com/www.dreamhomereport.com/voiceusage.PNG)
+
+### SMS Usage History
+The following screen shows a given line's recent SMS usage history. Notice here a SMS message is captured with the time stamp, and the other messaging party's number, the direction of the SMS (incoming or out going). 
+
+![SMS Usage](https://s3.amazonaws.com/www.dreamhomereport.com/smsusage.PNG)
